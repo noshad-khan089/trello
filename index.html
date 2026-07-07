@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#0f74b8;
+    padding:30px;
+}
+
+h1{
+    color:white;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.board{
+    display:flex;
+    gap:20px;
+}
+
+.column{
+    width:300px;
+    background:#ddd;
+    border-radius:10px;
+    padding:15px;
+}
+
+.column h2{
+    margin-bottom:15px;
+}
+
+.cards{
+    min-height:250px;
+}
+
+.card{
+    background:white;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+
+.card p{
+    margin-bottom:10px;
+}
+
+.card button{
+    margin:2px;
+    padding:5px 8px;
+    cursor:pointer;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin-top:10px;
+}
+
+.column>button{
+    margin-top:10px;
+    width:100%;
+    padding:8px;
+}</style>
+</head>
+<body>
+
+ 
+
+<h1>Simple Trello Board</h1>
+
+<div class="board">
+
+    <div class="column">
+        <h2>start</h2>
+
+        <div class="cards" id="backlog"></div>
+
+        <input type="text" id="backlogInput" placeholder="Add Task">
+        <button onclick="addCard('backlog')">Add</button>
+
+    </div>
+
+    <div class="column">
+        <h2>Progress</h2>
+
+        <div class="cards" id="progress"></div>
+
+        <input type="text" id="progressInput" placeholder="Add Task">
+        <button onclick="addCard('progress')">Add</button>
+
+    </div>
+
+    <div class="column">
+        <h2>Done</h2>
+
+        <div class="cards" id="done"></div>
+
+        <input type="text" id="doneInput" placeholder="Add Task">
+        <button onclick="addCard('done')">Add</button>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
